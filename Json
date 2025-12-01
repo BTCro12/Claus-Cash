@@ -1,0 +1,34 @@
+{
+  "name": "Claus Cash",
+  "symbol": "CLAUS",
+  "description": "Claus Cash – the festive meme coin of the Winter Wonderland Blocks. Merry minting – HO-CHO-HODL!",
+  "image": "https://raw.githubusercontent.com/BTCro12/Claus-Cash/main/IMG-20251201-WA0006.jpg",
+  "seller_fee_basis_points": 0,
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Santa Claus"
+    },
+    {
+      "trait_type": "Theme",
+      "value": "Christmas"
+    },
+    {
+      "trait_type": "World",
+      "value": "Winter Wonderland Blocks"
+    },
+    {
+      "trait_type": "Motto",
+      "value": "Merry Minting – Ho-Cho-HODL"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/BTCro12/Claus-Cash/main/IMG-20251201-WA0006.jpg",
+        "type": "image/jpeg"
+      }
+    ],
+    "category": "image"
+  }
+}
